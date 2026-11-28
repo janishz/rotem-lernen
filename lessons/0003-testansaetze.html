@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM 3: Testansätze</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+<script src="../assets/quiz.js" defer></script>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Kurs · Lektion 3 von 10 · ca. 15 Minuten</div>
+<h1>Testansätze</h1>
+<p class="lead">Nach dieser Lektion weißt du, was EXTEM, INTEM, FIBTEM, APTEM und HEPTEM jeweils enthalten, und kannst für eine klinische Frage das richtige Testpaar zum Vergleichen wählen.</p>
+
+<div class="box goal"><strong>Warum das zählt:</strong> Ein einzelner Kanal sagt nur, <em>dass</em> etwas gestört ist. Erst der Vergleich zweier Kanäle sagt, <em>warum</em>. Nach der Herz-Lungen-Maschine zum Beispiel: Restheparin oder Faktorenmangel?</div>
+
+<h2>0. Aufwärmen aus Lektion 1 und 2</h2>
+<div class="box">
+<ol>
+<li>Was misst die CFT, und in welcher Einheit?</li>
+<li>Ab welchem Lyse-Index spricht man von vorzeitiger Lyse?</li>
+<li>Welcher Kurvenabschnitt entspricht ungefähr Quick und aPTT?</li>
+</ol>
+<details><summary class="meta">Auflösung</summary>
+<p>1. Zeit vom Gerinnungseintritt bis 20 mm, in Sekunden · 2. unter 85 % · 3. die CT <span class="src">Lektion 1 und 2</span></p>
+</details>
+</div>
+
+<h2>1. Die Grundidee: Basis plus ein Zusatz</h2>
+<p>Es gibt zwei Basistests. Jeder weitere Test ist eine Basis mit genau einem Zusatz. Der Zusatz schaltet eine mögliche Ursache aus. Ändert sich die Kurve, war diese Ursache beteiligt.</p>
+<table>
+<tr><th>Test</th><th>Aufbau</th><th>Beantwortet</th></tr>
+<tr><td><strong>EXTEM</strong></td><td>Basis: extrinsische Aktivierung mit Tissue Factor. CT entspricht etwa der PZ (Quick). <span class="src">Buch S. 163, 168</span></td><td>Gesamtbild: Zeit, Festigkeit, Lyse</td></tr>
+<tr><td><strong>INTEM</strong></td><td>Basis: intrinsische Aktivierung (Ellagsäure bzw. Kaolin). CT entspricht etwa der aPTT, empfindlich für Heparin. <span class="src">Buch S. 129, 168</span></td><td>Intrinsischer Weg, Heparinwirkung</td></tr>
+<tr><td><strong>FIBTEM</strong></td><td>EXTEM + Cytochalasin D, das die Thrombozyten ausschaltet. Übrig bleibt der plasmatische Anteil der Festigkeit. <span class="src">Buch S. 130, 168</span></td><td>Fibrinogen bzw. Fibrinpolymerisation</td></tr>
+<tr><td><strong>APTEM</strong></td><td>EXTEM + Antifibrinolytikum (je nach Reagenz Tranexamsäure oder Aprotinin). <span class="src">Buch S. 130, 168</span></td><td>Ist es eine Hyperfibrinolyse?</td></tr>
+<tr><td><strong>HEPTEM</strong></td><td>INTEM + Heparinase, die Heparin in der Probe spaltet. <span class="src">Buch S. 129, 168</span></td><td>Heparin oder Faktorenmangel?</td></tr>
+<tr><td><span class="meta">NATEM</span></td><td class="meta">Nur Recalcifizierung, ohne Aktivator. Spielt in der Routine kaum eine Rolle. <span class="src">Buch S. 130</span></td><td class="meta">–</td></tr>
+</table>
+
+<h2>2. Drei Vergleiche, drei Fragen</h2>
+<p>Die Zahlen unten sind die Beispiele aus dem Buch. Die Kurven sind schematisch nachgezeichnet.</p>
+
+<h3>INTEM gegen HEPTEM: Heparin oder Faktoren?</h3>
+<div class="pair">
+<div><div class="t">INTEM</div><div id="p1a"></div><div class="v">CT 298 s</div></div>
+<div><div class="t">HEPTEM</div><div id="p1b"></div><div class="v">CT 152 s</div></div>
+</div>
+<p>Die CT wird mit Heparinase deutlich kürzer: <strong>Heparineffekt</strong>. <span class="src">Buch S. 165, Abb. 1.3.4</span> Die Regeln dazu <span class="src">Buch S. 134</span>:</p>
+<ul>
+<li>CT normalisiert sich im HEPTEM: reiner Heparineffekt</li>
+<li>CT bleibt gleich lang: Faktorenmangel</li>
+<li>CT wird kürzer, bleibt aber verlängert: Heparin <em>und</em> Faktorenmangel</li>
+</ul>
+<p class="meta">Klinischer Hintergrund aus dem Buch: Eine Protamin-Überdosierung kann selbst die Gerinnungszeit verlängern. Deshalb lohnt sich der Heparinnachweis vor weiterem Protamin. <span class="src">Buch S. 133</span></p>
+
+<h3>EXTEM gegen FIBTEM: Thrombozyten oder Fibrinogen?</h3>
+<div class="pair">
+<div><div class="t">EXTEM</div><div id="p2a"></div><div class="v">MCF 69 mm</div></div>
+<div><div class="t">FIBTEM</div><div id="p2b"></div><div class="v">MCF 17 mm</div></div>
+</div>
+<p>Der Unterschied zwischen beiden MCF-Werten ist der Anteil der Thrombozyten an der Festigkeit. Beim Gesunden sind das etwa 80 %, der plasmatische Anteil etwa 20 %. <span class="src">Buch S. 133, 165</span> Hier: 17 von 69 mm sind plasmatisch, der Rest kommt von den Thrombozyten.</p>
+
+<h3>EXTEM gegen APTEM: Ist es Lyse?</h3>
+<div class="pair">
+<div><div class="t">EXTEM</div><div id="p3a"></div><div class="v">LI60 56 %</div></div>
+<div><div class="t">APTEM</div><div id="p3b"></div><div class="v">LI60 98 %</div></div>
+</div>
+<p>Mit Antifibrinolytikum bleibt das Gerinnsel stabil: <strong>vorzeitige Lyse</strong> bestätigt. <span class="src">Buch S. 166, Abb. 1.3.6</span> APTEM deckt auch einen seltenen Gerinnselabriss als Artefakt auf. <span class="src">Buch S. 130</span></p>
+
+<h2>3. Was ROTEM nicht sieht</h2>
+<p>Eine unauffällige Thrombelastometrie schließt eine Hämostasestörung <strong>nicht</strong> aus. Nicht erfasst werden: <span class="src">Buch S. 169-170</span></p>
+<ul>
+<li>Von-Willebrand-Syndrom und andere Störungen der primären Hämostase</li>
+<li>ASS und P2Y12-Hemmer (Clopidogrel, Prasugrel, Ticagrelor)</li>
+<li>Milde Thrombozytenfunktionsstörungen</li>
+<li>Vaskulär bedingte Blutungen</li>
+</ul>
+<p>Blutet jemand bei normalem ROTEM, nennt das Buch drei Schritte: von Willebrand bedenken, Thrombozytenhemmer mit einem Funktionstest ausschließen, dann an eine chirurgische Blutung denken. <span class="src">Buch S. 171</span></p>
+<div class="box note">Für dich auf der Intensivstation wichtig: Nach Kardiochirurgie haben viele Patienten ASS oder P2Y12-Hemmer bekommen. Das zeigt ROTEM nicht.</div>
+
+<h2>4. Selbsttest</h2>
+<div id="quiz" class="quiz"></div>
+
+<h2>Morgen, ohne nachzusehen</h2>
+<p>Schreib die fünf Tests auf und daneben je den Zusatz und die Frage, die er beantwortet. Dann mit dem <a href="../reference/03-testansaetze.html">Spickzettel</a> vergleichen.</p>
+
+<h2>Weiterlesen</h2>
+<p><strong>Primärquelle:</strong> Gerinnung im klinischen Alltag, 9. Aufl. 2024, S. 129-134 (Testansätze, Heparinnachweis) und S. 164-171 (Interpretation, Grenzen). Etwa 15 Minuten.</p>
+
+<div class="box"><strong>Unklar?</strong> Frag im Chat nach, zum Beispiel: "Warum braucht man für FIBTEM Cytochalasin D?" oder "Wie unterscheide ich primäre und sekundäre Fibrinolyse?"</div>
+
+<div class="navrow">
+<a href="0002-parameter.html">← Lektion 2</a>
+<a href="../index.html">Übersicht</a>
+<span class="pending">Lektion 4: Fibrinogen vs. Thrombozyten (folgt) →</span>
+</div>
+</main>
+
+<script type="application/json" id="quiz-data">
+[
+ {"q":"Nach der Herz-Lungen-Maschine ist die INTEM-CT verlängert. Welches Testpaar klärt, ob noch Heparin wirkt?",
+  "options":["EXTEM und FIBTEM","EXTEM und APTEM","INTEM und HEPTEM"],
+  "answer":2,"why":"HEPTEM ist INTEM plus Heparinase. Verkürzt sich die CT, wirkt noch Heparin.","src":"Buch S. 133-134"},
+ {"q":"INTEM-CT 240 s, HEPTEM-CT 235 s. Was liegt am ehesten vor?",
+  "options":["Faktorenmangel ohne relevanten Heparineffekt","Reiner Heparineffekt ohne Faktorenmangel","Hyperfibrinolyse mit sekundärem Heparineffekt"],
+  "answer":0,"why":"Die CT ändert sich mit Heparinase kaum. Die Verlängerung kommt also nicht vom Heparin, sondern von den Faktoren.","src":"Buch S. 134, 164"},
+ {"q":"Was wird im FIBTEM pharmakologisch ausgeschaltet?",
+  "options":["Die Fibrinolyse","Die Thrombozyten","Das Heparin"],
+  "answer":1,"why":"Cytochalasin D hemmt die Thrombozyten. Übrig bleibt der plasmatische Anteil, vor allem Fibrinogen.","src":"Buch S. 130"},
+ {"q":"EXTEM-MCF 45 mm, FIBTEM-MCF 18 mm. Wo liegt das Problem am ehesten?",
+  "options":["Eher beim Fibrinogen, Thrombozyten unauffällig","Eher bei den Thrombozyten, Fibrinogen normal","Bei keinem von beiden, Befund normal"],
+  "answer":1,"why":"FIBTEM liegt im Normbereich (8-23 mm), die Gesamtfestigkeit ist aber vermindert. Also fehlt der thrombozytäre Anteil.","src":"Buch S. 133, 167"},
+ {"q":"Der EXTEM zeigt eine deutlich abfallende Kurve, LI60 60 %. Mit welchem Test bestätigst du die Lyse?",
+  "options":["HEPTEM","FIBTEM","APTEM"],
+  "answer":2,"why":"APTEM enthält ein Antifibrinolytikum. Bleibt die Kurve dort stabil, ist die Lyse bestätigt.","src":"Buch S. 130, 166"},
+ {"q":"Ein Patient blutet nach Bypass-OP, das ROTEM ist komplett normal. Was folgt daraus?",
+  "options":["Gerinnung sicher intakt, nur Chirurgie","Thrombozytenhemmer und vWF bleiben möglich","Hyperfibrinolyse ist damit sicher bewiesen"],
+  "answer":1,"why":"ASS, P2Y12-Hemmer und von-Willebrand-Störungen zeigt ROTEM nicht. Ein normales ROTEM schließt eine Gerinnungsstörung nicht aus.","src":"Buch S. 169-171"}
+]
+</script>
+<script>
+  const o = {height:120, maxMM:75, axis:false};
+  ROTEMCurve.render(document.getElementById("p1a"), {CT:298, CFT:200, MCF:60, tmax:2400}, o);
+  ROTEMCurve.render(document.getElementById("p1b"), {CT:152, CFT:200, MCF:60, tmax:2400}, o);
+  ROTEMCurve.render(document.getElementById("p2a"), {CT:60, CFT:90, MCF:69, tmax:2400}, o);
+  ROTEMCurve.render(document.getElementById("p2b"), {CT:60, CFT:600, MCF:17, tmax:2400}, o);
+  ROTEMCurve.render(document.getElementById("p3a"), {CT:60, CFT:100, MCF:62, ML:44, lysisStart:900, lysisDur:1200, tmax:3600}, o);
+  ROTEMCurve.render(document.getElementById("p3b"), {CT:60, CFT:100, MCF:62, ML:2, lysisStart:900, lysisDur:1200, tmax:3600}, o);
+</script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM 2: Parameter genau</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+<script src="../assets/quiz.js" defer></script>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Kurs · Lektion 2 von 10 · ca. 12 Minuten</div>
+<h1>Parameter genau</h1>
+<p class="lead">Nach dieser Lektion kennst du jeden ROTEM-Parameter mit Definition und Einheit und kannst einen Befund gegen die Referenzwerte als normal, verlängert oder vermindert einordnen.</p>
+
+<div class="box goal"><strong>Warum das zählt:</strong> Auf dem Ausdruck stehen Zahlen, keine Gläser. Wer weiß, was CT, CFT, A10, MCF und ML genau messen, sieht sofort, welcher Teil der Gerinnung betroffen ist.</div>
+
+<h2>0. Aufwärmen aus Lektion 1</h2>
+<p class="meta">Aus dem Kopf, ohne zurückzublättern. Das festigt mehr als erneutes Lesen.</p>
+<div class="box">
+<ol>
+<li>Welche vier Fragen stellst du an die Kurve, von links nach rechts?</li>
+<li>Welche drei Komponenten bestimmen die Festigkeit im EXTEM?</li>
+<li>Sektglas oder Cognacglas: Welches ist hypokoagulabel?</li>
+</ol>
+<details><summary class="meta">Auflösung</summary>
+<p>1. Wann startet es (CT)? Wie schnell wächst es (CFT)? Wie fest wird es (MCF)? Hält es (ML)? · 2. Thrombozyten, Fibrinogen, Faktor XIII · 3. Sektglas <span class="src">Lektion 1</span></p>
+</details>
+</div>
+
+<h2>1. Die Parameter</h2>
+<figure>
+<div id="curve-main"></div>
+<figcaption>Schema: Wo die Parameter auf der Kurve abgelesen werden. Gestrichelt: Ende von CT und Ende von CFT (20 mm).</figcaption>
+</figure>
+<table>
+<tr><th>Parameter</th><th>Definition</th><th>Einheit</th></tr>
+<tr><td><span class="chip z-ct">CT</span><br><span class="meta">Clotting Time</span></td><td>Zeit von der Aktivierung bis zum Gerinnungseintritt. Entspricht je nach Aktivator der PZ (EXTEM) oder der aPTT (INTEM). <span class="src">Buch S. 163</span></td><td>s</td></tr>
+<tr><td><span class="chip z-cft">CFT</span><br><span class="meta">Clot Formation Time</span></td><td>Zeit vom Gerinnungseintritt bis zu 20 mm Amplitude. Maß für die Geschwindigkeit der Gerinnselbildung. <span class="src">Buch S. 128, 163</span></td><td>s</td></tr>
+<tr><td><span class="chip z-cft">α</span><br><span class="meta">Alpha-Winkel</span></td><td>Steilheit der Kurve, ebenfalls Maß für die Geschwindigkeit der Gerinnselbildung. <span class="src">Buch S. 163</span></td><td>Grad</td></tr>
+<tr><td><span class="chip z-mcf">A5, A10</span></td><td>Amplitude 5 bzw. 10 Minuten nach Beginn der Gerinnselbildung. <span class="src">Buch S. 128</span></td><td>mm</td></tr>
+<tr><td><span class="chip z-mcf">MCF</span><br><span class="meta">Maximum Clot Firmness</span></td><td>Größte Amplitude der Kurve, also die maximale Festigkeit des Gerinnsels. <span class="src">Buch S. 128, 163</span></td><td>mm</td></tr>
+<tr><td><span class="chip z-ml">LI30, LI60</span><br><span class="meta">Lyse-Index</span></td><td>Restamplitude nach 30 bzw. 60 Minuten in Prozent der MCF. <strong>Unter 85 %</strong> spricht man von vorzeitiger Lyse bzw. Hyperfibrinolyse. <span class="src">Buch S. 128, 163</span></td><td>%</td></tr>
+<tr><td><span class="chip z-ml">ML</span><br><span class="meta">Maximale Lyse</span></td><td>Gegenstück zum LI: der Verlust an Amplitude. LI 85 % entspricht ML 15 %. <span class="src">Buch S. 128</span></td><td>%</td></tr>
+</table>
+
+<div class="box note"><strong>Zwei Gruppen merken:</strong> CT, CFT und α sind <strong>Zeiten bzw. Geschwindigkeit</strong>. A5, A10 und MCF sind <strong>Festigkeit</strong> in mm. LI und ML beschreiben, ob die Festigkeit <strong>hält</strong>.</div>
+
+<h3>Warum A5 und A10?</h3>
+<p>Die MCF ist erst nach etlichen Minuten erreicht. Die frühen Amplituden geben die Festigkeit schon nach 5 bis 10 Minuten. Die S3-Leitlinie zitiert eine Studie, in der EXTEM A5 ≤ 40 mm und FIBTEM A5 ≤ 9 mm eine traumainduzierte Koagulopathie erkannten und eine Massivtransfusion vorhersagten. <span class="src">S3-LL Polytrauma, Kap. 2.4, PDF-S. 197 (Hagemo et al.)</span> Wie man diese Grenzen nutzt, kommt in Lektion 7.</p>
+
+<h3>Kleiner Widerspruch im Buch</h3>
+<p class="meta">Auf S. 128 wird der Lyse-Index ab <em>Beginn der Gerinnselbildung</em> gerechnet, auf S. 163 ab <em>Erreichen der MCF</em>. Maßgeblich ist, wie euer Gerät ihn ausgibt. Das prüfen wir, sobald du das Gerät nachlieferst.</p>
+
+<h2>2. Referenzwerte</h2>
+<p>Werte aus dem Buch, Tabelle 1.3.8 <span class="src">Buch S. 167</span>:</p>
+<table>
+<tr><th></th><th>CT (s)</th><th>CFT (s)</th><th>α (°)</th><th>MCF (mm)</th><th>LI60 (%)</th></tr>
+<tr><td><strong>EXTEM</strong></td><td>36–69</td><td>53–143</td><td>62–81</td><td>54–69</td><td>&gt; 85</td></tr>
+<tr><td><strong>INTEM</strong></td><td>102–176</td><td>43–91</td><td>73–82</td><td>54–69</td><td>&gt; 85</td></tr>
+<tr><td><strong>FIBTEM</strong></td><td>36–70</td><td>–</td><td>–</td><td>8–23</td><td>–</td></tr>
+</table>
+<div class="box note"><strong>Wichtig:</strong> Referenzwerte hängen vom Gerät und den Reagenzien ab. ROTEM delta, ROTEM sigma und TEG sind nicht austauschbar, selbst Kassettentypen können abweichen. <span class="src">S3-LL Polytrauma, Kap. 2.4, PDF-S. 202</span> <span class="src">Buch S. 167</span> Am Gerät gelten die dort angezeigten Werte. Diese Tabelle dient nur zum Üben.</div>
+<p>Grob reicht für den Alltag: <strong>EXTEM CT ungefähr eine Minute, INTEM CT ungefähr zwei bis drei Minuten, MCF in EXTEM und INTEM etwa 55 bis 70 mm, FIBTEM-MCF etwa 8 bis 23 mm.</strong></p>
+
+<h2>3. Selbsttest</h2>
+<p class="meta">Für die Zahlen gilt die Tabelle oben. Erst antworten, dann nachsehen.</p>
+<div id="quiz" class="quiz"></div>
+
+<h2>Morgen, ohne nachzusehen</h2>
+<p>Schreib die sieben Parameter mit Einheit untereinander und ordne sie den drei Gruppen zu: Zeit, Festigkeit, Lyse. Dann mit dem <a href="../reference/02-parameter.html">Spickzettel</a> vergleichen.</p>
+
+<h2>Weiterlesen</h2>
+<p><strong>Primärquelle:</strong> Gerinnung im klinischen Alltag, 9. Aufl. 2024, Kap. 1.3.5 Viskoelastometrische Verfahren, S. 161-171 (F. Prüller). Etwa 10 Minuten.<br>
+<span class="meta">Dazu S. 127-128 (T. Lang) für A5, A10 und Lyse-Index.</span></p>
+
+<div class="box"><strong>Unklar?</strong> Frag im Chat nach, zum Beispiel: "Warum ist die INTEM-CT länger als die EXTEM-CT?"</div>
+
+<div class="navrow">
+<a href="0001-messprinzip-und-kurve.html">← Lektion 1</a>
+<a href="../index.html">Übersicht</a>
+<a href="0003-testansaetze.html">Lektion 3: Testansätze →</a>
+</div>
+</main>
+
+<script type="application/json" id="quiz-data">
+[
+ {"q":"Ein EXTEM zeigt CT 112 s. Wie ordnest du das ein?",
+  "options":["CT im Normbereich, unauffällig","CT verlängert, Gerinnungseintritt verzögert","CT verkürzt, Gerinnung beschleunigt"],
+  "answer":1,"why":"Die EXTEM-CT liegt laut Buchtabelle bei 36-69 s. 112 s ist deutlich verlängert.","src":"Buch S. 167"},
+ {"q":"Was misst die CFT?",
+  "options":["Zeit vom Gerinnungseintritt bis 20 mm","Zeit von Aktivierung bis Gerinnungseintritt","Zeit bis zur maximalen Gerinnselfestigkeit"],
+  "answer":0,"why":"Die CFT beginnt am Ende der CT und endet, wenn die Amplitude 20 mm erreicht.","src":"Buch S. 128, 163"},
+ {"type":"zone","q":"Tippe auf den Abschnitt, in dem du den Alpha-Winkel abliest.",
+  "curve":{"CT":240,"CFT":330,"MCF":60,"ML":20,"lysisStart":2500,"lysisDur":900,"tmax":3600},
+  "answer":"cft","why":"Der Alpha-Winkel beschreibt die Steilheit des Anstiegs, also die Phase der Gerinnselbildung.","src":"Buch S. 128, 163"},
+ {"q":"Ein FIBTEM zeigt MCF 6 mm. Was bedeutet das?",
+  "options":["plasmatische Festigkeit vermindert, unter Norm","plasmatische Festigkeit erhöht, über Norm","plasmatische Festigkeit normal, in Norm"],
+  "answer":0,"why":"Die FIBTEM-MCF liegt laut Buchtabelle bei 8-23 mm. 6 mm ist vermindert.","src":"Buch S. 167"},
+ {"q":"Ab welchem Lyse-Index spricht man von vorzeitiger Lyse?",
+  "options":["LI60 über 95 Prozent","LI60 unter 85 Prozent","LI60 unter 50 Prozent"],
+  "answer":1,"why":"Liegt der Lyse-Index unter 85 %, spricht man von vorzeitiger Lyse bzw. Hyperfibrinolyse. Das entspricht einer ML über 15 %.","src":"Buch S. 128, 163"},
+ {"q":"Warum sind A5 und A10 im Schockraum nützlich?",
+  "options":["Sie zeigen die Lyse sehr früh","Sie ersetzen die Messung der CT","Sie zeigen die Festigkeit sehr früh"],
+  "answer":2,"why":"A5 und A10 geben die Festigkeit nach 5 bzw. 10 Minuten, lange bevor die MCF erreicht ist.","src":"Buch S. 128; S3-LL PDF-S. 197"},
+ {"q":"Ein Kollege vergleicht einen ROTEM-sigma-Wert mit dem Normbereich aus einem TEG-Handbuch. Was sagst du?",
+  "options":["Passt, Normbereiche sind geräteübergreifend gleich","Passt nicht, Werte sind nicht austauschbar","Passt nur für die CT, sonst nicht"],
+  "answer":1,"why":"ROTEM, TEG und selbst verschiedene ROTEM-Generationen liefern nicht austauschbare Werte.","src":"S3-LL PDF-S. 202"}
+]
+</script>
+<script>
+  ROTEMCurve.render(document.getElementById("curve-main"),
+    {CT:240, CFT:330, MCF:60, ML:25, lysisStart:2300, lysisDur:1100, tmax:3600},
+    {zones:true, labels:true, height:250, zoneNames:{ct:"CT", cft:"CFT · α", mcf:"A5 · A10 · MCF", ml:"LI · ML"}});
+</script>
+</body>
+</html>
