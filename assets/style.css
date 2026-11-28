@@ -1,0 +1,93 @@
+/* ROTEM-Kurs: gemeinsames Stylesheet für alle Lektionen und Spickzettel */
+:root {
+  --bg: #fbfaf7;
+  --text: #1f1d1a;
+  --muted: #6b665e;
+  --rule: #e3dfd6;
+  --accent: #9b2c2c;        /* Blutrot, sparsam */
+  --accent-soft: #f3e3e1;
+  --ok: #2f6b3a;
+  --ok-soft: #e2efe3;
+  --bad: #9b2c2c;
+  --bad-soft: #f6e1df;
+  --curve: #9b2c2c;
+  --curve-fill: rgba(155, 44, 44, 0.14);
+  --zone-ct: rgba(66, 103, 178, 0.13);
+  --zone-cft: rgba(196, 140, 30, 0.15);
+  --zone-mcf: rgba(47, 107, 58, 0.13);
+  --zone-ml: rgba(120, 60, 150, 0.13);
+  --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1917; --text: #ebe7df; --muted: #a39d92; --rule: #34312c;
+    --accent: #e07a6e; --accent-soft: #3a2422; --ok: #7cc48a; --ok-soft: #1f3324;
+    --bad: #e07a6e; --bad-soft: #3a2422; --curve: #e07a6e; --curve-fill: rgba(224,122,110,0.18);
+    --card: #22211e;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1a1917; --text: #ebe7df; --muted: #a39d92; --rule: #34312c;
+  --accent: #e07a6e; --accent-soft: #3a2422; --ok: #7cc48a; --ok-soft: #1f3324;
+  --bad: #e07a6e; --bad-soft: #3a2422; --curve: #e07a6e; --curve-fill: rgba(224,122,110,0.18);
+  --card: #22211e;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 18px; line-height: 1.6;
+}
+main { max-width: 700px; margin: 0 auto; padding: 32px 16px 80px; }
+h1, h2, h3 { font-weight: 600; line-height: 1.25; }
+h1 { font-size: 1.9rem; margin: 0.2em 0 0.3em; }
+h2 { font-size: 1.3rem; margin-top: 2.2em; border-top: 1px solid var(--rule); padding-top: 1.2em; }
+h3 { font-size: 1.05rem; margin-top: 1.6em; }
+a { color: var(--accent); }
+.kicker { font-family: system-ui, sans-serif; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: 1.1rem; color: var(--muted); }
+.meta { font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); }
+.src { font-family: system-ui, sans-serif; font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+.src::before { content: "↗ "; }
+.box { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 18px; margin: 1.2em 0; }
+.box.goal { border-left: 4px solid var(--accent); }
+.box.note { background: var(--accent-soft); border-color: transparent; }
+figure { margin: 1.5em 0; }
+figcaption { font-family: system-ui, sans-serif; font-size: 0.82rem; color: var(--muted); margin-top: 6px; }
+svg { max-width: 100%; height: auto; display: block; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; margin: 1em 0; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: system-ui, sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.navrow { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: system-ui, sans-serif; font-size: 0.9rem; margin-top: 3em; border-top: 1px solid var(--rule); padding-top: 1em; }
+.pending { color: var(--muted); }
+
+/* Zonen-Farben (Kurve und Legende) */
+.z-ct { background: var(--zone-ct); } .z-cft { background: var(--zone-cft); }
+.z-mcf { background: var(--zone-mcf); } .z-ml { background: var(--zone-ml); }
+.chip { display: inline-block; padding: 0 6px; border-radius: 4px; }
+
+/* Quiz */
+.quiz { font-family: system-ui, sans-serif; font-size: 0.98rem; }
+.q { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+.q-text { font-weight: 600; margin-bottom: 10px; }
+.q button.opt { display: block; width: 100%; text-align: left; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; margin: 6px 0; cursor: pointer; }
+.q button.opt:hover:not([disabled]) { border-color: var(--accent); }
+.q button.opt.right { background: var(--ok-soft); border-color: var(--ok); }
+.q button.opt.wrong { background: var(--bad-soft); border-color: var(--bad); }
+.q button.opt[disabled] { cursor: default; }
+.q .fb { margin-top: 8px; font-size: 0.9rem; }
+.q .fb.right { color: var(--ok); } .q .fb.wrong { color: var(--bad); }
+.score { font-family: system-ui, sans-serif; font-weight: 600; margin-top: 10px; }
+.zone-task .curve-wrap { cursor: crosshair; }
+.zone-rect { cursor: pointer; }
+.zone-rect:hover { stroke: var(--accent); stroke-width: 1.5; }
+
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; }
+  main { max-width: none; padding: 0; }
+  .quiz, .navrow, .noprint { display: none; }
+  h2 { break-after: avoid; }
+  .box, figure, table { break-inside: avoid; }
+}

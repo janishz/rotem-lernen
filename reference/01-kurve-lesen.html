@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM Spickzettel: Kurve lesen</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Spickzettel 1</div>
+<h1>Kurve lesen</h1>
+
+<div id="c"></div>
+
+<table>
+<tr><th>Abschnitt</th><th>Frage</th><th>Bildet ab</th></tr>
+<tr><td><span class="chip z-ct">CT</span></td><td>Wann startet es?</td><td>Thrombinbildung, ungefähr Quick und aPTT</td></tr>
+<tr><td><span class="chip z-cft">CFT</span></td><td>Wie schnell wächst es?</td><td>Geschwindigkeit bis 20 mm</td></tr>
+<tr><td><span class="chip z-mcf">MCF</span></td><td>Wie fest wird es?</td><td>Thrombozyten + Fibrinogen + Faktor XIII</td></tr>
+<tr><td><span class="chip z-ml">ML</span></td><td>Hält es?</td><td>Fibrinolyse</td></tr>
+</table>
+
+<h3>Messprinzip</h3>
+<p>Citratblut + Aktivator im fixierten Cup, Stempel dreht knapp 5° hin und her, Fibrinfäden bremsen ihn, die Bremsung wird als Amplitude (mm) über die Zeit gezeichnet. Spiegelbildliche Darstellung.</p>
+
+<h3>Blickdiagnose</h3>
+<table>
+<tr><td><strong>Sektglas</strong></td><td>lange CT, niedrige MCF</td><td>hypokoagulabel</td></tr>
+<tr><td><strong>Weinglas</strong></td><td>normal</td><td>normal</td></tr>
+<tr><td><strong>Cognacglas</strong></td><td>kurze CT, hohe MCF</td><td>hyperkoagulabel</td></tr>
+</table>
+
+<p class="meta">Quellen: Gerinnung im klinischen Alltag, 9. Aufl. 2024, S. 122-133 · Miller's Anesthesia Kap. 46 · Aus <a href="../lessons/0001-messprinzip-und-kurve.html">Lektion 1</a> · <a href="../index.html">Übersicht</a></p>
+</main>
+<script>
+ROTEMCurve.render(document.getElementById("c"), {CT:300, CFT:360, MCF:58, ML:40, lysisStart:2100, lysisDur:1200, tmax:3600},
+  {zones:true, height:220, zoneNames:{ct:"CT",cft:"CFT",mcf:"MCF",ml:"ML"}});
+</script>
+</body>
+</html>

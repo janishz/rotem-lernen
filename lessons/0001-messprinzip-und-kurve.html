@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM 1: Messprinzip und Kurve</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+<script src="../assets/quiz.js" defer></script>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Kurs · Lektion 1 von 10 · ca. 12 Minuten</div>
+<h1>Messprinzip und Kurve</h1>
+<p class="lead">Nach dieser Lektion kannst du auf jeder ROTEM-Kurve zeigen, wo Gerinnungszeit, Gerinnselbildung, Festigkeit und Lyse abgebildet sind, und eine Kurve auf einen Blick als hypo-, normo- oder hyperkoagulabel einordnen.</p>
+
+<div class="box goal"><strong>Warum das zählt:</strong> Im Schockraum, im OP und auf der Intensivstation liest du die Kurve, bevor das Labor fertig ist. Bevor du einzelne Zahlen deutest, musst du sehen, <em>welcher Teil</em> der Kurve auffällig ist. Davon hängt ab, was du als Nächstes anschaust.</div>
+
+<h2>1. Was Quick und aPTT nicht sehen</h2>
+<p>Quick und aPTT brechen die Messung ab, sobald sich das erste Gerinnsel bildet. Sie zeigen also nur, <em>wann</em> Thrombin entsteht. ROTEM misst weiter und erfasst damit auch, <em>wie fest</em> das Gerinnsel wird und <em>ob es hält</em>. <span class="src">Gerinnungsbuch S. 122, 126-127</span></p>
+<p>Die klassischen Tests wurden nach dem Buch von Internisten für internistische Fragen entwickelt, nicht für die perioperative Blutung. Genau dort sind Störungen von Festigkeit und Stabilität aber häufig und behandlungsbedürftig. <span class="src">Gerinnungsbuch S. 122</span></p>
+
+<h2>2. Das Messprinzip</h2>
+<figure>
+<svg viewBox="0 0 640 230" aria-label="Schema ROTEM-Messzelle">
+  <g font-family="system-ui, sans-serif" font-size="13" fill="var(--text)">
+    <!-- Cup -->
+    <path d="M200 70 L200 200 Q200 214 214 214 L346 214 Q360 214 360 200 L360 70" fill="none" stroke="var(--muted)" stroke-width="2.5"/>
+    <rect x="203" y="120" width="154" height="91" fill="var(--curve-fill)"/>
+    <!-- Stempel -->
+    <rect x="262" y="20" width="36" height="170" rx="4" fill="var(--card)" stroke="var(--text)" stroke-width="2"/>
+    <!-- Fibrinfäden -->
+    <g stroke="var(--curve)" stroke-width="1.4">
+      <path d="M203 135 Q232 128 262 140"/><path d="M203 160 Q235 170 262 158"/><path d="M203 185 Q230 178 262 188"/>
+      <path d="M298 138 Q328 150 357 134"/><path d="M298 162 Q326 154 357 166"/><path d="M298 186 Q330 194 357 182"/>
+    </g>
+    <!-- Drehpfeil -->
+    <path d="M250 38 Q280 22 310 38" fill="none" stroke="var(--accent)" stroke-width="2"/>
+    <path d="M250 38 l2 -9 M250 38 l9 2 M310 38 l-2 -9 M310 38 l-9 2" stroke="var(--accent)" stroke-width="2"/>
+    <text x="320" y="30">Stempel dreht hin und her (knapp 5°)</text>
+    <text x="40" y="110">Cup fixiert</text>
+    <text x="40" y="128" fill="var(--muted)" font-size="12">Citratblut + Aktivator</text>
+    <text x="380" y="160">Fibrinfäden bremsen</text>
+    <text x="380" y="178">den Stempel</text>
+    <text x="380" y="200" fill="var(--muted)" font-size="12">→ Bremsung = Amplitude (mm)</text>
+  </g>
+</svg>
+<figcaption>Schema nach Gerinnungsbuch S. 123-124 (Abb. 36A). Beim ROTEM ist das Cup fixiert und der Stempel bewegt sich; beim klassischen TEG ist es umgekehrt.</figcaption>
+</figure>
+<ol>
+<li>Citratblut kommt ins Cup, ein Aktivator startet die Gerinnung. <span class="src">Gerinnungsbuch S. 123</span></li>
+<li>Der Stempel dreht von einer Feder angetrieben knapp 5° hin und her. <span class="src">Gerinnungsbuch S. 124</span></li>
+<li>Zwischen Stempel und Cupwand bilden sich Fibrinfäden. Je fester das Gerinnsel, desto stärker wird die Bewegung gebremst.</li>
+<li>Diese Bremsung wird über die Zeit als Kurve aufgezeichnet. Die Probe wird dabei bei 37 °C gemessen. <span class="src">Miller Kap. 46, Viscoelastic Measures</span></li>
+</ol>
+
+<h2>3. Die vier Abschnitte der Kurve</h2>
+<p>Die Kurve wird spiegelbildlich nach oben und unten gezeichnet. Die Breite entspricht der Gerinnselfestigkeit in mm. Lies sie von links nach rechts:</p>
+<figure>
+<div id="curve-main"></div>
+<figcaption>Farben wie in der Tabelle darunter: <span class="chip z-ct">CT</span> <span class="chip z-cft">CFT</span> <span class="chip z-mcf">MCF</span> <span class="chip z-ml">ML</span>. Schematische Kurve mit übertriebenen Werten, damit alle Abschnitte sichtbar sind. Echte Kurven folgen in Lektion 2.</figcaption>
+</figure>
+<table>
+<tr><th>Abschnitt</th><th>Was du siehst</th><th>Was dahinter steckt</th></tr>
+<tr><td><span class="chip z-ct">CT</span> Gerinnungszeit</td><td>Flache Linie bis zum Beginn der Gerinnselbildung</td><td>Thrombinbildung, ungefähr das, was Quick und aPTT messen <span class="src">S. 126-127</span></td></tr>
+<tr><td><span class="chip z-cft">CFT</span> Gerinnselbildung</td><td>Anstieg bis 20 mm Amplitude</td><td>Wie schnell das Gerinnsel wächst <span class="src">S. 128</span></td></tr>
+<tr><td><span class="chip z-mcf">MCF</span> Festigkeit</td><td>Maximale Breite der Kurve</td><td>Zusammenspiel von Thrombozyten, Fibrinogen und Faktor XIII <span class="src">S. 132</span></td></tr>
+<tr><td><span class="chip z-ml">ML</span> Lyse</td><td>Wieder schmaler werdende Kurve</td><td>Fibrinolyse, das Gerinnsel löst sich auf <span class="src">S. 128</span></td></tr>
+</table>
+<div class="box note">Merke die Reihenfolge als Frage: <strong>Wann</strong> startet es? <strong>Wie schnell</strong> wächst es? <strong>Wie fest</strong> wird es? <strong>Hält</strong> es?</div>
+
+<h2>4. Blickdiagnose: die drei Gläser</h2>
+<p>Die Beurteilung sollte zuerst eine Blickdiagnose sein. Das Buch nutzt dafür eine Faustregel nach K. Steiner. <span class="src">Gerinnungsbuch S. 132, Abb. 40</span></p>
+<table>
+<tr><th>Form</th><th>Kurve</th><th>Bedeutung</th></tr>
+<tr><td><strong>Sektglas</strong><br><span class="meta">lang, schmal</span></td><td style="width:45%"><div id="g-sekt"></div></td><td>Lange CT, niedrige MCF: <strong>hypokoagulabel</strong></td></tr>
+<tr><td><strong>Weinglas</strong></td><td><div id="g-wein"></div></td><td>Normale Kurve</td></tr>
+<tr><td><strong>Cognacglas</strong><br><span class="meta">kurz, breit</span></td><td><div id="g-cognac"></div></td><td>Kurze CT, hohe MCF: <strong>hyperkoagulabel</strong></td></tr>
+</table>
+<p class="meta">Die Gläser zeigen nur die Richtung. Welche Ursache dahintersteckt, also Fibrinogen, Thrombozyten, Faktoren, Heparin oder Lyse, klären die Testansätze in Lektion 3 bis 6.</p>
+
+<h2>5. Selbsttest</h2>
+<p class="meta">Erst antworten, dann lesen. Falsche Antworten sind hier nützlich.</p>
+<div id="quiz" class="quiz"></div>
+
+<h2>Morgen, ohne nachzusehen</h2>
+<p>Zeichne die Kurve aus dem Kopf auf ein Blatt, mit den vier Abschnitten und je einer Zeile, was dahinter steckt. Danach mit dem <a href="../reference/01-kurve-lesen.html">Spickzettel</a> vergleichen.</p>
+
+<h2>Weiterlesen</h2>
+<p><strong>Primärquelle:</strong> Gerinnung im klinischen Alltag, 9. Aufl. 2024, Kap. 1.2.26 Viskoelastische Testsysteme, S. 122-133 (T. Lang). Etwa 10 Minuten Lesezeit.<br>
+<span class="meta">Gegenlesen: Miller's Anesthesia, Kap. 46 (Panigrahi und Liu), Abschnitt "Viscoelastic Measures of Coagulation".</span></p>
+<p class="meta">Hinweis: Das Gerinnungsbuch wurde mit Unterstützung von CSL Behring erstellt. Für die Grundlagen in dieser Lektion spielt das keine Rolle, bei der Therapie gleichen wir später mit der S3-Leitlinie Polytrauma ab.</p>
+
+<div class="box"><strong>Unklar?</strong> Frag einfach im Chat nach, zum Beispiel: "Warum ist die Kurve gespiegelt?" oder "Was ist der Unterschied zu TEG genau?" Dafür bin ich da.</div>
+
+<div class="navrow">
+<a href="../index.html">← Übersicht</a>
+<a href="../reference/01-kurve-lesen.html">Spickzettel: Kurve lesen</a>
+<span class="pending">Lektion 2: Parameter (folgt) →</span>
+</div>
+</main>
+
+<script type="application/json" id="quiz-data">
+[
+ {"q":"Was bremst beim ROTEM die Bewegung des Stempels?",
+  "options":["Erythrozyten am Boden des Cups","Fibrinfäden zwischen Stempel und Cupwand","Viskosität des flüssigen Plasmas allein"],
+  "answer":1,"why":"Fibrinfäden spannen sich zwischen Stempel und Cupwand. Je fester das Gerinnsel, desto stärker die Bremsung, desto breiter die Kurve.","src":"Gerinnungsbuch S. 123"},
+ {"type":"zone","q":"Tippe auf den Abschnitt, der am ehesten dem entspricht, was Quick und aPTT messen.",
+  "curve":{"CT":300,"CFT":360,"MCF":58,"ML":40,"lysisStart":2100,"lysisDur":1200,"tmax":3600},
+  "answer":"ct","why":"Die Gerinnungszeit (CT) bildet die Thrombinbildung ab. Dort hören Quick und aPTT auf zu messen.","src":"Gerinnungsbuch S. 126"},
+ {"q":"Wovon hängt die Gerinnselfestigkeit im EXTEM ab?",
+  "options":["Thrombozyten, Fibrinogen und Faktor XIII","Faktor VII, X und Antithrombin","Erythrozyten, Albumin und Faktor VIII"],
+  "answer":0,"why":"Die Festigkeit im Standardansatz entsteht aus dem Zusammenspiel von Thrombozyten, Fibrinogen und Faktor XIII.","src":"Gerinnungsbuch S. 132"},
+ {"q":"Eine Kurve sieht aus wie ein Sektglas. Was bedeutet das?",
+  "options":["kurze CT, hohe MCF: hyperkoagulabel","normale CT, normale MCF: unauffällig","lange CT, niedrige MCF: hypokoagulabel"],
+  "answer":2,"why":"Sektglas heißt lang und schmal: spät startend und wenig fest, also hypokoagulabel.","src":"Gerinnungsbuch S. 132"},
+ {"type":"zone","q":"Tippe auf den Abschnitt, in dem du eine Fibrinolyse erkennst.",
+  "curve":{"CT":240,"CFT":300,"MCF":62,"ML":55,"lysisStart":1800,"lysisDur":1200,"tmax":3600},
+  "answer":"ml","why":"Wird die Kurve nach dem Maximum wieder schmaler, löst sich das Gerinnsel auf. Das ist der Lyse-Abschnitt.","src":"Gerinnungsbuch S. 128"},
+ {"q":"Was misst ROTEM, was Quick und aPTT nicht erfassen?",
+  "options":["Zeit bis zur ersten Thrombinbildung","Spiegel einzelner Gerinnungsfaktoren im Plasma","Festigkeit und Stabilität des Gerinnsels"],
+  "answer":2,"why":"Quick und aPTT stoppen bei Beginn der Gerinnselbildung. ROTEM misst weiter und erfasst so Festigkeit und Stabilität.","src":"Gerinnungsbuch S. 122, 127"},
+ {"type":"zone","q":"Tippe auf den Abschnitt, der zeigt, wie fest das Gerinnsel maximal wird.",
+  "curve":{"CT":200,"CFT":260,"MCF":60,"ML":30,"lysisStart":2400,"lysisDur":1000,"tmax":3600},
+  "answer":"mcf","why":"Die maximale Breite der Kurve ist die maximale Gerinnselfestigkeit (MCF).","src":"Gerinnungsbuch S. 128"}
+]
+</script>
+<script>
+  const zn = {ct:"CT · wann?", cft:"CFT · wie schnell?", mcf:"MCF · wie fest?", ml:"ML · hält es?"};
+  ROTEMCurve.render(document.getElementById("curve-main"),
+    {CT:300, CFT:360, MCF:58, ML:40, lysisStart:2100, lysisDur:1200, tmax:3600}, {zones:true, zoneNames:zn, height:260});
+  const small = {width:300, height:100, maxMM:75, axis:false};
+  ROTEMCurve.render(document.getElementById("g-sekt"),  {CT:700, CFT:1000, MCF:32, tmax:2400}, small);
+  ROTEMCurve.render(document.getElementById("g-wein"),  {CT:240, CFT:300, MCF:58, tmax:2400}, small);
+  ROTEMCurve.render(document.getElementById("g-cognac"),{CT:100, CFT:110, MCF:74, tmax:2400}, small);
+</script>
+</body>
+</html>
