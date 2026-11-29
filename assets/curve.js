@@ -88,5 +88,37 @@
     return svg;
   }
 
-  window.ROTEMCurve = { render, amp };
+
+  /* Befund-Panel: mehrere Kanäle nebeneinander mit Werten.
+     channels: [{name, CT, CFT, MCF, ML?, lysisStart?, lysisDur?, A10?, LI?, show:[..]}] */
+  function panel(target, channels, opt = {}) {
+    target.innerHTML = "";
+    const grid = document.createElement("div");
+    grid.className = "pair";
+    channels.forEach((c) => {
+      const box = document.createElement("div");
+      const t = document.createElement("div"); t.className = "t"; t.textContent = c.name; box.appendChild(t);
+      const cv = document.createElement("div"); box.appendChild(cv);
+      const p = Object.assign({ tmax: opt.tmax || 2400 }, c);
+      if (p.noClot) { p.MCF = 0.5; p.CT = p.tmax; p.CFT = 100; }
+      p.CFT = Math.min(p.CFT || 200, 4000);
+      p.CT = Math.min(p.CT || 60, p.tmax - 10);
+      render(cv, p, { height: 110, maxMM: 75, axis: false });
+      const v = document.createElement("div"); v.className = "v";
+      const parts = [];
+      if (c.noClot) parts.push("keine Gerinnselbildung");
+      else {
+        if (c.CT != null) parts.push("CT " + c.CT + " s");
+        if (c.A10 != null) parts.push("A10 " + c.A10 + " mm");
+        if (c.MCF != null) parts.push("MCF " + c.MCF + " mm");
+        if (c.MLshow != null) parts.push("ML " + c.MLshow + " %");
+      }
+      v.textContent = parts.join(" · ");
+      box.appendChild(v);
+      grid.appendChild(box);
+    });
+    target.appendChild(grid);
+  }
+
+  window.ROTEMCurve = { render, amp, panel };
 })();

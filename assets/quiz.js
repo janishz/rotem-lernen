@@ -46,6 +46,16 @@
           },
         });
       } else {
+        if (item.panel) {
+          const pw = document.createElement("div");
+          box.appendChild(pw);
+          window.ROTEMCurve.panel(pw, item.panel, item.panelOpt || {});
+        }
+        if (item.info) {
+          const inf = document.createElement("div");
+          inf.className = "meta"; inf.style.margin = "6px 0"; inf.innerHTML = item.info;
+          box.appendChild(inf);
+        }
         item.options.forEach((o, j) => {
           const b = document.createElement("button");
           b.className = "opt"; b.type = "button"; b.textContent = o;

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM 7: Von der Kurve zur Ursache</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+<script src="../assets/quiz.js" defer></script>
+<style>
+  .flow { counter-reset: s; list-style: none; padding: 0; margin: 1.2em 0; }
+  .flow li { position: relative; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 14px 10px 48px; margin: 0 0 10px; }
+  .flow li::before { counter-increment: s; content: counter(s); position: absolute; left: 12px; top: 10px; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font-family: system-ui, sans-serif; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; }
+  .flow strong { display: block; }
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Kurs · Lektion 7 von 10 · ca. 15 Minuten</div>
+<h1>Von der Kurve zur Ursache</h1>
+<p class="lead">Nach dieser Lektion hast du einen festen Ablauf, mit dem du jeden ROTEM-Befund in derselben Reihenfolge durchgehst, ohne etwas zu vergessen.</p>
+
+<div class="box goal"><strong>Warum das zählt:</strong> Unter Druck im Schockraum oder nachts auf der Intensivstation hilft keine lose Sammlung von Mustern, sondern eine feste Reihenfolge. Die Lektionen 4 bis 6 werden hier zu einem Ablauf.</div>
+
+<h2>0. Aufwärmen</h2>
+<div class="box">
+<ol>
+<li>Welche Form hat die Kurve bei Hyperfibrinolyse?</li>
+<li>Wann gilt eine verlängerte EXTEM-CT laut S3 als Faktorenproblem?</li>
+<li>EXTEM-Festigkeit niedrig, FIBTEM niedrig: Was fehlt?</li>
+</ol>
+<details><summary class="meta">Auflösung</summary>
+<p>1. Spindelform · 2. CT ≥ 80 s bei erhaltener Festigkeit (A10 ≥ 45 mm) und normalem FIBTEM · 3. Fibrinogen <span class="src">Lektion 4-6</span></p>
+</details>
+</div>
+
+<h2>1. Der Ablauf</h2>
+<ol class="flow">
+<li><strong>Rahmen prüfen</strong>Temperatur &gt; 34 °C, pH &gt; 7,2, Calcium &gt; 1 mmol/l, Hämatokrit &gt; 24 %. <span class="src">Buch S. 550</span><br><span class="meta">Wichtig: ROTEM misst bei 37 °C und berücksichtigt Temperatur, Calcium und pH des Patienten nicht. Eine Hypothermie sieht man in der Kurve also nicht. <span class="src">Buch S. 564</span> <span class="src">Miller Kap. 46</span></span></li>
+<li><strong>Lyse?</strong>Jeder Hinweis auf Hyperfibrinolyse in EXTEM oder FIBTEM zählt, mit APTEM bestätigen. Im Trauma-Algorithmus des Buchs steht die Antifibrinolyse an erster Stelle. <span class="src">S3-LL PDF-S. 203</span> <span class="src">Buch S. 550</span></li>
+<li><strong>Festigkeit</strong>EXTEM A5/A10 bzw. MCF zu niedrig? Dann FIBTEM: niedrig heißt Fibrinogen, normal heißt Thrombozyten. <span class="src">S3-LL PDF-S. 203</span></li>
+<li><strong>Zeit</strong>EXTEM-CT verlängert <em>bei erhaltener Festigkeit</em>: Faktorenmangel. <span class="src">S3-LL PDF-S. 203</span></li>
+<li><strong>Heparin</strong>INTEM-CT verlängert: HEPTEM vergleichen, besonders nach HLM oder Cell-Saver. <span class="src">Buch S. 134, 550</span></li>
+<li><strong>Alles normal, aber Blutung?</strong>Thrombozytenfunktion (ASS, P2Y12-Hemmer), von Willebrand, chirurgische Blutung. Die S3-Leitlinie empfiehlt, die Diagnostik um eine Thrombozytenfunktionstestung zu ergänzen (Empf. 2.4.15, Grad B). <span class="src">Buch S. 171</span> <span class="src">S3-LL PDF-S. 203</span></li>
+<li><strong>Wiederholen</strong>Etwa 15 Minuten nach jeder Therapie erneut messen. <span class="src">Buch S. 550</span></li>
+</ol>
+
+<div class="box note"><strong>Und über allem:</strong> Behandelt wird der blutende Patient, nicht ein Referenzwert. Viskoelastische Tests zeigen wegen ihres hohen negativen Vorhersagewerts vor allem, was <em>nicht</em> ersetzt werden muss. <span class="src">S3-LL PDF-S. 202</span> <span class="src">Buch S. 170</span></div>
+
+<h3>Ein kleiner Widerspruch</h3>
+<p class="meta">Beim Rahmen nennt das Buch an anderer Stelle Temperatur &gt; 35 °C und Calcium &gt; 0,9 mmol/l. <span class="src">Buch S. 535</span> Die Richtung ist gleich, die genaue Grenze legt euer Hausstandard fest.</p>
+
+<h2>2. Warum diese Reihenfolge?</h2>
+<ul>
+<li><strong>Rahmen zuerst</strong>, weil die Kurve Hypothermie, Azidose und Hypokalzämie nicht abbildet.</li>
+<li><strong>Festigkeit vor Zeit</strong>, weil wenig Fibrinogen und wenige Thrombozyten die CT selbst verlängern. <span class="src">S3-LL PDF-S. 203</span></li>
+<li><strong>Normalbefund am Ende</strong>, weil ROTEM primäre Hämostase und Plättchenhemmer nicht sieht. <span class="src">Buch S. 169-170</span></li>
+</ul>
+
+<h2>3. Selbsttest: Was ist der nächste Schritt?</h2>
+<div id="quiz" class="quiz"></div>
+
+<h2>Morgen, ohne nachzusehen</h2>
+<p>Schreib die sieben Schritte in der richtigen Reihenfolge auf, je mit einem Stichwort. Dann mit dem <a href="../reference/07-ablauf.html">Spickzettel</a> vergleichen. Den druckst du dir am besten aus.</p>
+
+<h2>Weiterlesen</h2>
+<p><strong>Primärquelle:</strong> S3-Leitlinie Polytrauma, Kap. 2.4, PDF-S. 201-203 (Empfehlungen 2.4.14 und 2.4.15, Algorithmus). Etwa 10 Minuten.<br>
+<span class="meta">Dazu: Gerinnung im klinischen Alltag, S. 550-551 (Blutungsalgorithmen mit ROTEM-Parametern).</span></p>
+
+<div class="box"><strong>Unklar?</strong> Frag im Chat nach, zum Beispiel: "Wie passt Multiplate in diesen Ablauf?"</div>
+
+<div class="navrow">
+<a href="0006-hyperfibrinolyse.html">← Lektion 6</a>
+<a href="../index.html">Übersicht</a>
+<a href="0008-faelle-op-schockraum.html">Lektion 8: Fälle →</a>
+</div>
+</main>
+
+<script type="application/json" id="quiz-data">
+[
+ {"q":"Schockraum, Temperatur 33,5 °C, pH 7,08. Das ROTEM sieht passabel aus. Was folgt?",
+  "options":["Gerinnung in Ordnung, nichts weiter","Rahmen korrigieren, ROTEM misst bei 37 °C","ROTEM wiederholen bei Raumtemperatur"],
+  "answer":1,"why":"ROTEM misst bei 37 °C und bildet Temperatur und pH nicht ab. Die Rahmenbedingungen sind verletzt (Temp. unter 34 °C, pH unter 7,2).","src":"Buch S. 550, 564"},
+ {"q":"EXTEM spindelförmig, FIBTEM ebenfalls. Was ist der nächste Schritt?",
+  "options":["FIBTEM mit EXTEM vergleichen","APTEM zur Bestätigung ansehen","HEPTEM mit INTEM vergleichen"],
+  "answer":1,"why":"Spindelform spricht für Hyperfibrinolyse. APTEM bestätigt sie.","src":"Buch S. 574; S3-LL PDF-S. 203"},
+ {"q":"EXTEM: CT 90 s, A10 33 mm. FIBTEM: A10 12 mm. Welcher Schritt kommt zuerst?",
+  "options":["Festigkeit: Thrombozytenproblem","Zeit: Faktorenmangel","Heparin: HEPTEM prüfen"],
+  "answer":0,"why":"Die Festigkeit ist vermindert, FIBTEM normal: Thrombozyten. Die CT-Verlängerung kann daher kommen und ist erst bei erhaltener Festigkeit ein Faktorenzeichen.","src":"S3-LL PDF-S. 203"},
+ {"q":"Nach Bypass-OP: EXTEM normal, INTEM-CT 380 s. Was ist der nächste Schritt?",
+  "options":["APTEM auf Lyse prüfen","FIBTEM auf Fibrinogen prüfen","HEPTEM auf Heparin prüfen"],
+  "answer":2,"why":"Isolierte INTEM-CT-Verlängerung nach HLM: an Restheparin denken und mit HEPTEM vergleichen.","src":"Buch S. 134, 573"},
+ {"q":"Starke Blutung, alle ROTEM-Kanäle normal, Rahmen in Ordnung. Was jetzt?",
+  "options":["Fibrinogen trotzdem geben","Thrombozytenfunktion, vWF, Chirurgie","ROTEM in fünf Minuten wiederholen"],
+  "answer":1,"why":"Bei normalem ROTEM: Thrombozytenhemmer und vWF bedenken, dann an eine chirurgische Blutung denken.","src":"Buch S. 171; S3-LL PDF-S. 203"},
+ {"q":"Wann misst du nach einer Therapie erneut?",
+  "options":["etwa nach 15 Minuten","erst nach 2 Stunden","erst am nächsten Morgen"],
+  "answer":0,"why":"Der Buchalgorithmus wiederholt FIBTEM bzw. EXTEM etwa 15 Minuten nach der Therapie.","src":"Buch S. 550"}
+]
+</script>
+</body>
+</html>

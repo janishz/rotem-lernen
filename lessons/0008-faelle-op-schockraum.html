@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROTEM 8: Fälle OP und Schockraum</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/curve.js"></script>
+<script src="../assets/quiz.js" defer></script>
+</head>
+<body>
+<main>
+<div class="kicker">ROTEM-Kurs · Lektion 8 von 10 · ca. 15 Minuten</div>
+<h1>Fälle aus OP und Schockraum</h1>
+<p class="lead">Acht echte Befunde aus dem Buch, gemischt. Du gehst jeden mit dem Ablauf aus Lektion 7 durch und benennst das führende Problem.</p>
+
+<div class="box goal"><strong>Warum das zählt:</strong> Im Alltag kommen die Muster nicht sortiert. Gemischtes Üben ist anstrengender als Üben nach Thema, bleibt aber deutlich besser hängen. Fehler sind hier ausdrücklich erwünscht.</div>
+
+<h2>Der Ablauf zum Mitnehmen</h2>
+<p class="meta">1 Rahmen · 2 Lyse? · 3 Festigkeit (EXTEM, dann FIBTEM) · 4 Zeit (EXTEM-CT bei erhaltener Festigkeit) · 5 Heparin (INTEM/HEPTEM) · 6 Normal, aber Blutung? · 7 Wiederholen nach 15 min. <a href="0007-ablauf.html">Lektion 7</a> · <a href="../reference/07-ablauf.html">Spickzettel</a></p>
+<p class="meta">Grenzwerte nach S3-Algorithmus: EXTEM A10 &lt; 45 bzw. MCF &lt; 55 mm, FIBTEM A10 &lt; 10 bzw. MCF &lt; 12 mm, EXTEM-CT ≥ 80 s. Normbereiche zur Orientierung: EXTEM-CT 38-79 s, INTEM-CT 100-240 s, MCF 50-72 mm, FIBTEM-MCF 9-25 mm <span class="src">Buch S. 566</span>.</p>
+
+<h2>Fälle</h2>
+<div id="quiz" class="quiz"></div>
+
+<h2>Was du jetzt kannst</h2>
+<p>Wenn du die meisten Fälle richtig hattest, kannst du die Muster in gemischter Reihenfolge erkennen. Das ist die Grundlage für die Therapie in Lektion 10. Fälle, die du falsch hattest, schau dir in zwei Tagen noch einmal an, ohne vorher die Lösung zu lesen.</p>
+
+<h2>Weiterlesen</h2>
+<p><strong>Primärquelle:</strong> Gerinnung im klinischen Alltag, 9. Aufl. 2024, Kap. 6.3.3 ROTEM-Fallberichte, S. 579-583. Dort steht auch, was in den Fällen gegeben wurde. Etwa 10 Minuten.</p>
+
+<div class="box"><strong>Unklar?</strong> Schick mir im Chat einen Befund aus deinem Alltag (ohne Patientendaten), dann gehen wir ihn gemeinsam durch.</div>
+
+<div class="navrow">
+<a href="0007-ablauf.html">← Lektion 7</a>
+<a href="../index.html">Übersicht</a>
+<span class="pending">Lektion 9: Kardiochirurgie (folgt) →</span>
+</div>
+</main>
+
+<script type="application/json" id="quiz-data">
+[
+ {"q":"Reitunfall, stumpfes Bauchtrauma mit Leberruptur. Was ist das führende Problem?",
+  "info":"Labor: Quick 75 %, aPTT 41 s, Fibrinogen 134 mg/dl, Thrombozyten 115.000/µl",
+  "panel":[{"name":"EXTEM","CT":135,"CFT":262,"MCF":48},{"name":"INTEM","CT":462,"CFT":265,"MCF":48},{"name":"FIBTEM","CT":127,"CFT":3000,"MCF":6}],
+  "options":["Fibrinogenmangel, FIBTEM stark vermindert","Heparineffekt, INTEM-CT stark verlängert","Thrombozytenmangel bei normalem FIBTEM"],
+  "answer":0,"why":"Festigkeit vor Zeit: EXTEM-MCF 48 mm ist vermindert, FIBTEM-MCF nur 6 mm. Das Fibrin fehlt. Die langen CT können auch davon kommen.","src":"Buch S. 579"},
+ {"q":"Polytrauma, eingeklemmt, 34,1 °C, pH 7,31, Hkt 25 %. Erst die Lyse: Liegt eine Hyperfibrinolyse vor?",
+  "info":"Vorab extern: 5 EK, 2000 IE PPSB, 1500 ml HES, 2000 ml Ringer",
+  "panel":[{"name":"EXTEM","CT":175,"CFT":497,"MCF":32},{"name":"APTEM","CT":147,"CFT":568,"MCF":32}],
+  "options":["Ja, APTEM deutlich besser","Nein, APTEM nicht besser","Unklar, APTEM fehlt hier"],
+  "answer":1,"why":"Die MCF ist im APTEM mit 32 mm genauso niedrig wie im EXTEM. Das Antifibrinolytikum ändert nichts, also keine Hyperfibrinolyse.","src":"Buch S. 581"},
+ {"q":"Gleicher Patient, jetzt die Festigkeit. Labor: Thrombozyten 45.000/µl, Fibrinogen 51 mg/dl.",
+  "panel":[{"name":"EXTEM","CT":175,"CFT":497,"MCF":32},{"name":"FIBTEM","CT":138,"CFT":2600,"MCF":7}],
+  "options":["Nur Thrombozyten vermindert","Fibrinogen und Thrombozyten vermindert","Nur Fibrinogen vermindert"],
+  "answer":1,"why":"EXTEM-MCF 32 mm und FIBTEM 7 mm sind beide stark vermindert. Der Abstand von 25 mm ist klein, also fehlt auch der Thrombozytenanteil.","src":"Buch S. 581"},
+ {"q":"Kontrolle nach Fibrinogen, PPSB und einem TK. Was fällt auf?",
+  "panel":[{"name":"EXTEM","CT":193,"CFT":224,"MCF":48},{"name":"FIBTEM","CT":45,"CFT":1894,"MCF":11},{"name":"APTEM","CT":63,"CFT":325,"MCF":41}],
+  "options":["Festigkeit jetzt völlig normal","Neue Hyperfibrinolyse im APTEM","EXTEM-CT weiter stark verlängert"],
+  "answer":2,"why":"Die Festigkeit hat sich gebessert, die EXTEM-CT ist mit 193 s aber weiterhin stark verlängert. Im Buch wurde das gezielt weiter behandelt.","src":"Buch S. 582"},
+ {"q":"Patient mit Blutungsneigung. Was liegt vor?",
+  "panel":[{"name":"EXTEM","CT":52,"CFT":281,"MCF":43},{"name":"FIBTEM","CT":52,"CFT":3000,"MCF":13}],
+  "options":["Fibrinogenmangel","Thrombozytenmangel","Heparineffekt"],
+  "answer":1,"why":"EXTEM-MCF vermindert, FIBTEM normal: Thrombozyten. Im Buchfall 64.000/µl.","src":"Buch S. 571-572"},
+ {"q":"Was liegt vor? EXTEM ist normal.",
+  "panel":[{"name":"INTEM","CT":700,"CFT":151,"MCF":59},{"name":"HEPTEM","CT":156,"CFT":26,"MCF":79}],
+  "options":["Heparineffekt","Faktorenmangel","Hyperfibrinolyse"],
+  "answer":0,"why":"INTEM-CT stark verlängert, im HEPTEM normal: Heparin. Nach Protamin normalisierte sich auch das INTEM.","src":"Buch S. 573"},
+ {"q":"Was ist das führende Problem?",
+  "panel":[{"name":"EXTEM","CT":41,"CFT":338,"MCF":25,"ML":60,"lysisStart":1200,"lysisDur":1000},{"name":"APTEM","CT":40,"CFT":263,"MCF":38},{"name":"FIBTEM","CT":40,"CFT":3000,"MCF":15,"ML":60,"lysisStart":1200,"lysisDur":1000}],
+  "options":["Hyperfibrinolyse, APTEM klar besser","Heparineffekt, CT überall verlängert","Faktorenmangel, CT im EXTEM verlängert"],
+  "answer":0,"why":"Spindelform im EXTEM und FIBTEM, deutlich bessere Kurve im APTEM. Dazu spricht APTEM 38 mm bei FIBTEM 15 mm für eine zusätzliche Thrombozytopenie.","src":"Buch S. 575-576"},
+ {"q":"Postoperativ, Blutung am 2. bis 3. Tag. Woran denkst du?",
+  "panel":[{"name":"EXTEM","CT":60,"CFT":52,"MCF":73,"ML":15,"lysisStart":1500,"lysisDur":1500,"tmax":3600,"MLshow":15},{"name":"APTEM","CT":68,"CFT":70,"MCF":69,"ML":17,"lysisStart":1500,"lysisDur":1500,"tmax":3600,"MLshow":17}],
+  "options":["Faktor-XIII-Mangel, Spiegel bestimmen","Hyperfibrinolyse, APTEM bestätigt sie","Thrombozytenmangel, FIBTEM ist normal"],
+  "answer":0,"why":"Milde Lyse, die im APTEM nicht verschwindet, und Blutung typischerweise 2 bis 3 Tage postoperativ: Hinweis auf Faktor-XIII-Mangel.","src":"Buch S. 576-578"}
+]
+</script>
+</body>
+</html>
